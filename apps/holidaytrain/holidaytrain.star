@@ -834,7 +834,7 @@ def get_schema():
                 id = "notify_min",
                 name = "Phone early warning",
                 desc = "Send an early phone alert this long before the train passes you.",
-                icon = "hourglassHalf",
+                icon = "clock",
                 default = DEFAULT_NOTIFY_MIN,
                 options = [schema.Option(display = "Off", value = "0")] + [schema.Option(display = "%s minutes" % m, value = m) for m in ["5", "10", "15", "20", "30"]],
             ),
