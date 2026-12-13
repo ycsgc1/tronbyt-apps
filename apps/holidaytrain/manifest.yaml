@@ -1,0 +1,15 @@
+---
+id: holidaytrain
+name: Holiday Train
+summary: Holiday lights train alert
+desc: Tells you when a Metro-North or LIRR holiday lights train is about to pass your home, from MTA TrainTime's live train data. Optional phone alerts through a Home Assistant webhook.
+author: ycsgc1
+fileName: holidaytrain.star
+packageName: holidaytrain
+recommendedInterval: 1
+category: transit
+tags:
+  - mta
+  - metro-north
+  - lirr
+  - holiday

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Replay logs and GTFS downloads stay local
+logs/
+*.jsonl
+gtfs/
+
+# Rendered locally; CI renders previews as artifacts
+*.local.webp
