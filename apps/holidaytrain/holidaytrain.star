@@ -539,7 +539,6 @@ def accel_time(dist, speed):
 
 def arrival_estimate(times, spots):
     """Pass time for a trip only seen on station boards: interpolate between the two stations around you."""
-    line = spots[0]["line"]
     home = spots[0]["home"]
     miles = spots[0]["miles"]
     known = [(miles[c], t) for c, t in times.items() if c in miles]

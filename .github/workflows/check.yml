@@ -90,9 +90,6 @@ jobs:
           pixlet render apps/holidaytrain/holidaytrain.star \
             'location={"lat":"40.80516","lng":"-73.93915"}' test_mode=true \
             -o previews/holidaytrain.webp || true
-          pixlet render -z 8 apps/holidaytrain/holidaytrain.star \
-            'location={"lat":"40.80516","lng":"-73.93915"}' test_mode=true \
-            -o previews/holidaytrain@8x.webp || true
           ls -la previews
 
       - name: Upload previews
