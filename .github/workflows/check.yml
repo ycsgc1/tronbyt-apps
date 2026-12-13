@@ -45,6 +45,24 @@ jobs:
           path: format.diff
           if-no-files-found: ignore
 
+      - name: Lint (pixlet lint; the fixes it can make are in the lint-diff artifact)
+        if: success() || failure()
+        run: |
+          status=0
+          pixlet lint -r apps || status=1
+          pixlet lint --fix -r apps || true
+          git diff > lint.diff
+          git checkout -- apps
+          exit $status
+
+      - name: Upload lint diff
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lint-diff
+          path: lint.diff
+          if-no-files-found: ignore
+
       - name: pixlet check (every app)
         if: success() || failure()
         run: |
